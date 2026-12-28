@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07070c">
+  <title>Ольга Викторовна Логвиненко — преподаватель физики, астрономии и информатики</title>
+  <meta name="description" content="Персональный сайт Ольги Викторовны Логвиненко, преподавателя высшей категории из Ростова-на-Дону. Учебники, практикумы, достижения и материалы для занятий.">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preload" href="assets/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/saturn.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="shine" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.2 9.5 14.5 10.8 24 12 14.5 13.2 13.2 14.5 12 24 10.8 14.5 9.5 13.2 0 12 9.5 10.8 10.8 9.5 12 0Z"/></symbol>
+ <symbol id="atom" viewBox="0 0 32 32"><ellipse cx="16" cy="16" rx="14" ry="5.5"/><ellipse cx="16" cy="16" rx="14" ry="5.5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="14" ry="5.5" transform="rotate(-60 16 16)"/><circle cx="16" cy="16" r="1.5" fill="currentColor"/></symbol>
+ <symbol id="planet" viewBox="0 0 32 32"><circle cx="16" cy="16" r="10.5"/><path d="M6 17c-3 2.5-4.9 5-4.2 6.3C4 27.5 33 12 30 8c-.7-1-3-.9-6 .1"/></symbol>
+ <symbol id="code" viewBox="0 0 32 32"><path d="m9 9-7 7 7 7m14-14 7 7-7 7M19 5l-6 22"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home" aria-label="Ольга Логвиненко, на главную"><img src="assets/logo.svg" width="82" height="54" alt=""></a>
+  <nav id="nav" aria-label="Меню">
+   <a class="active" href="#home">Главная</a>
+   <a href="#about">Обо мне</a>
+   <a href="#books">Издания</a>
+   <a href="#awards">Достижения</a>
+   <a href="#materials">Материалы</a>
+  </nav>
+  <a class="pill outline contact" href="#contacts">Связаться <svg class="up"><use href="#arrow"/></svg></a>
+  <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+ </div>
+</header>
+<main>
+ <section id="home" class="hero" aria-label="Главная">
+  <div class="sky" aria-hidden="true"><canvas id="stars"></canvas><div class="flares"></div></div>
+  <div class="universe">
+   <div class="orbit o1"><b></b></div><div class="orbit o2"><b></b></div>
+   <div class="art">
+    <img class="live" src="assets/saturn.webp" alt="Сатурн" fetchpriority="high">
+    <img src="assets/neptune.webp" alt="Нептун" fetchpriority="low">
+    <img src="assets/moon.webp" alt="Луна" fetchpriority="low">
+   </div>
+   <button id="hotspot" aria-haspopup="dialog"><i></i><span>Сатурн</span><svg><use href="#plus"/></svg></button>
+  </div>
+  <div class="wrap intro">
+   <div class="eyebrow"><svg><use href="#shine"/></svg><span>Преподаватель высшей категории <b>· Бессрочно</b></span></div>
+   <h1>Ольга<br>Викторовна<br><em>Логвиненко</em></h1>
+   <div class="subjects">
+    <span><svg><use href="#atom"/></svg>Физика</span>
+    <span><svg><use href="#planet"/></svg>Астрономия</span>
+    <span><svg><use href="#code"/></svg>Информатика</span>
+   </div>
+   <a href="#about" class="pill primary">Моё портфолио <svg class="down"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="wrap bottom">
+   <a class="scroll micro" href="#about"><svg viewBox="0 0 22 32"><rect x="1" y="1" width="20" height="30" rx="10"/><path d="M11 8v5"/></svg>Листайте вниз</a>
+   <div class="controls" role="group" aria-label="Космическая галерея">
+    <div class="progress" aria-live="polite"><span id="current">01</span><i></i>03</div>
+    <button class="round prev" aria-label="Предыдущий объект"><svg><use href="#arrow"/></svg></button>
+    <button class="round next" aria-label="Следующий объект"><svg><use href="#arrow"/></svg></button>
+   </div>
+  </div>
+ </section>
+ <section class="block" id="about">
+  <div class="wrap bio">
+   <div class="portrait">
+    <div class="frame"><img src="assets/olga.jpg" alt="Ольга Викторовна Логвиненко" loading="lazy"></div>
+    <svg><use href="#shine"/></svg>
+   </div>
+   <div>
+    <div class="eyebrow">01 &nbsp; / &nbsp; Обо мне</div>
+    <h2>Путь в <em>педагогику</em></h2>
+    <p>Я выросла в семье учителей. Общий педагогический стаж нашей семьи — 125 лет. Мой собственный стаж — больше 15 лет. Высшая квалификационная категория присвоена мне бессрочно.</p>
+    <p>Окончила школу с золотой медалью, а в Ростовском государственном педагогическом университете получила квалификацию учителя физики и математики. Я магистр физико-математического образования по направлению «Информатика в образовании».</p>
+    <p>В Ростовском-на-Дону строительном колледже я преподаю физику, астрономию и информатику, руковожу исследованиями студентов. На уроках использую активные методы обучения и проблемные задачи.</p>
+    <button class="text-btn" id="moreBio">Профессиональный путь <svg><use href="#plus"/></svg></button>
+   </div>
+  </div>
+  <blockquote class="wrap">«Чтобы иметь право учить, надо постоянно <em>учиться самому</em>»</blockquote>
+ </section>
+ <section class="block" id="books">
+  <div class="wrap">
+   <div class="eyebrow">02 &nbsp; / &nbsp; Издания</div>
+   <h2>Учебники <em>и практикумы</em></h2>
+   <p class="lead">Я пишу для студентов колледжей и техникумов. Мои книги выходят в издательстве «КноРус» и доступны в электронной библиотеке BOOK.RU.</p>
+   <div class="library"></div>
+   <a class="text-btn" href="https://book.ru/" target="_blank" rel="noopener">Перейти в BOOK.RU <svg class="up"><use href="#arrow"/></svg></a>
+  </div>
+ </section>
+ <section class="block" id="awards">
+  <div class="wrap">
+   <div class="eyebrow">03 &nbsp; / &nbsp; Достижения</div>
+   <h2>Награды <em>и признание</em></h2>
+   <div id="timeline"></div>
+   <button class="text-btn" id="diplomas">Смотреть дипломы и награды <svg class="up"><use href="#arrow"/></svg></button>
+  </div>
+ </section>
+ <section class="block" id="materials">
+  <div class="wrap">
+   <div class="eyebrow">04 &nbsp; / &nbsp; Портфолио</div>
+   <h2>Учебные <em>материалы</em></h2>
+   <p class="lead">Занятия, рабочие программы и исследования студентов. Публикации открываются на nsportal.ru.</p>
+   <div class="filters"></div>
+   <div class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="Поиск по материалам" type="search" placeholder="Поиск по материалам"><span id="count" aria-live="polite"></span></div>
+   <div id="results"></div>
+   <button class="pill outline" id="more">Показать ещё <svg><use href="#plus"/></svg></button>
+  </div>
+ </section>
+</main>
+<footer class="block" id="contacts">
+ <div class="wrap">
+  <div class="eyebrow"><svg><use href="#shine"/></svg>Ростов-на-Дону</div>
+  <h2>Связаться <em>со мной</em></h2>
+  <p>Для вопросов и отзывов открыта моя гостевая книга на nsportal.ru.</p>
+  <div class="links">
+   <a class="pill primary" href="https://nsportal.ru/user/190512/guestbook" target="_blank" rel="noopener">Гостевая книга <svg class="up"><use href="#arrow"/></svg></a>
+   <a class="pill outline" href="https://vk.com/id337116541" target="_blank" rel="noopener">ВКонтакте <svg class="up"><use href="#arrow"/></svg></a>
+  </div>
+  <div class="credits"><span>© Ольга Викторовна Логвиненко</span><a href="https://nsportal.ru/arutyunyan-olga-viktorovna" target="_blank" rel="noopener">Профиль на nsportal.ru ↗</a><a href="#home" class="round" aria-label="Наверх"><svg><use href="#arrow"/></svg></a></div>
+ </div>
+</footer>
+<dialog aria-labelledby="modalTitle">
+ <button class="round close" aria-label="Закрыть"><svg><use href="#plus"/></svg></button>
+ <div id="panel"></div>
+</dialog>
+</body></html>
